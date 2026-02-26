@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Meeting Request",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "calendar_agent",
+      "type": "Agent",
+      "label": "Calendar Scheduling Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Scheduling Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "calendar_agent"
+    },
+    {
+      "source": "calendar_agent",
+      "target": "output_node"
+    }
+  ]
+}

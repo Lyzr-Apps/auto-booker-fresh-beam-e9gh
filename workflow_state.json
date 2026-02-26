@@ -1,0 +1,10 @@
+{
+  "agents": {
+    "calendar_scheduling_agent": {
+      "agent_id": "69a0199bd52d80a5e9a6f8ad",
+      "name": "Calendar Scheduling Agent",
+      "model": "gpt-4.1",
+      "provider": "openai"
+    }
+  }
+}

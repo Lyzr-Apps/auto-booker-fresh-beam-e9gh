@@ -1,0 +1,62 @@
+{
+  "agent_name": "Calendar Scheduling Agent",
+  "agent_id": "69a0199bd52d80a5e9a6f8ad",
+  "description": "Conversational agent that checks availability on Google Calendar, finds free slots, creates/updates/deletes events with attendees and Meet links based on user requests and configured preferences",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "message": "string",
+      "suggested_slots": [
+        {
+          "date": "string",
+          "start_time": "string",
+          "end_time": "string"
+        }
+      ],
+      "event_details": "string",
+      "action_taken": "string",
+      "events_list": [
+        {
+          "title": "string",
+          "date": "string",
+          "start_time": "string",
+          "end_time": "string",
+          "attendees": [
+            "string"
+          ],
+          "meet_link": "string",
+          "status": "string"
+        }
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "message": "The agent's response text to the user",
+      "suggested_slots": [
+        {
+          "date": "Date of the available slot",
+          "start_time": "Start time of the slot",
+          "end_time": "End time of the slot"
+        }
+      ],
+      "event_details": "sample",
+      "action_taken": "What action was performed",
+      "events_list": [
+        {
+          "title": "Event title",
+          "date": "Event date",
+          "start_time": "Event start time",
+          "end_time": "Event end time",
+          "attendees": [
+            "sample string"
+          ],
+          "meet_link": "Google Meet link",
+          "status": "Event status"
+        }
+      ]
+    }
+  }
+}

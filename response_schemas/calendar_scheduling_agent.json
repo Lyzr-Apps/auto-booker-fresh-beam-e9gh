@@ -1,0 +1,66 @@
+{
+  "agent_name": "Calendar Scheduling Agent",
+  "agent_id": "69a0199bd52d80a5e9a6f8ad",
+  "description": "Conversational agent that checks availability on Google Calendar, finds free slots, creates/updates/deletes events with attendees and Meet links based on user requests and configured preferences",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "message": "string",
+      "suggested_slots": [
+        {
+          "date": "string",
+          "start_time": "string",
+          "end_time": "string"
+        }
+      ],
+      "event_details": {
+        "title": "string",
+        "date": "string",
+        "start_time": "string",
+        "end_time": "string",
+        "attendees": ["string"],
+        "meet_link": "string",
+        "status": "string"
+      },
+      "action_taken": "string",
+      "events_list": [
+        {
+          "title": "string",
+          "date": "string",
+          "start_time": "string",
+          "end_time": "string",
+          "attendees": ["string"],
+          "meet_link": "string",
+          "status": "string"
+        }
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "message": "I found 3 available slots for your meeting tomorrow.",
+      "suggested_slots": [
+        {
+          "date": "2026-02-27",
+          "start_time": "10:00 AM",
+          "end_time": "11:00 AM"
+        },
+        {
+          "date": "2026-02-27",
+          "start_time": "2:00 PM",
+          "end_time": "3:00 PM"
+        },
+        {
+          "date": "2026-02-27",
+          "start_time": "4:00 PM",
+          "end_time": "5:00 PM"
+        }
+      ],
+      "event_details": null,
+      "action_taken": "found_slots",
+      "events_list": []
+    }
+  }
+}
